@@ -13,25 +13,7 @@ I have 1+ year of experience building production apps with Flutter, Node.js and 
 
 ## Featured work
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3>🐄 ePashudhan</h3>
-<p>Smart cattle monitoring with live health tracking from sensors. Farmer, vet and admin roles, plus video consultations and prescriptions.</p>
-<sub>Flutter, Node.js, PostgreSQL, AWS, MQTT, WebSocket</sub>
-</td>
-<td width="33%" valign="top">
-<h3>🌲 Wild Netra</h3>
-<p>Human-wildlife conflict management for the forest department, with real-time alerts, incident tracking and synced patrol monitoring.</p>
-<sub>Flutter, BLoC, Clean Architecture, Node.js, PostgreSQL, AWS</sub>
-</td>
-<td width="33%" valign="top">
-<h3>🚓 Smart Patrolling</h3>
-<p>Built for Ahilyanagar Police: real-time GPS patrol tracking, activity logs, performance tracking and notifications.</p>
-<sub>Flutter, Node.js, PostgreSQL, AWS, GPS</sub>
-</td>
-</tr>
-</table>
+<p align="center"><img src="assets/projects.svg" width="100%" alt="ePashudhan, Wild Netra and Smart Patrolling"/></p>
 
 <details>
 <summary><b>More projects</b></summary>
