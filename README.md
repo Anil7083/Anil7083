@@ -49,6 +49,8 @@ I have 1+ year of experience building production apps with Flutter, Node.js and 
 
 ## Activity
 
+<p align="center"><img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/></p>
+
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anil7083&theme=github_dark" height="160" alt="GitHub stats"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anil7083&theme=github_dark" height="160" alt="Top languages"/>
@@ -60,3 +62,5 @@ I have 1+ year of experience building production apps with Flutter, Node.js and 
 
 - **Anthropic:** AI Fluency Framework & Foundations, Model Context Protocol: Advanced Topics, Claude Code in Action
 - **Others:** Node.js (Scaler), React.js (Great Learning), Career Essentials (Microsoft & LinkedIn)
+
+<p align="center"><img src="assets/footer.svg" width="100%" alt=""/></p>
