@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/header.svg" width="100%" alt="Anil Abnave, full stack Flutter developer"/></p>
 
 <p align="center">
-<a href="https://linkedin.com/in/anilabnave"><img src="https://img.shields.io/badge/LinkedIn-0E2A23?style=for-the-badge&logo=linkedin&logoColor=7CF2B0" alt="LinkedIn"/></a>
-<a href="mailto:anilabnav6469@gmail.com"><img src="https://img.shields.io/badge/Email-0E2A23?style=for-the-badge&logo=gmail&logoColor=7CF2B0" alt="Email"/></a>
+<a href="https://linkedin.com/in/anilabnave"><img src="https://img.shields.io/badge/LinkedIn-0B1026?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
+<a href="mailto:anilabnav6469@gmail.com"><img src="https://img.shields.io/badge/Email-0B1026?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/></a>
 </p>
 
 I have 1+ year of experience building production apps with Flutter, Node.js and PostgreSQL, deployed on AWS (EC2, S3, Route 53). My focus is IoT and real-time systems, where performance and clean architecture matter.
@@ -53,7 +53,7 @@ I have 1+ year of experience building production apps with Flutter, Node.js and 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anil7083&theme=github_dark" height="160" alt="GitHub stats"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anil7083&theme=github_dark" height="160" alt="Top languages"/>
 </p>
-<p align="center"><img src="https://streak-stats.demolab.com?user=Anil7083&background=0E2A23&ring=7CF2B0&fire=FFB547&currStreakLabel=7CF2B0&sideLabels=EAF4EF&currStreakNum=EAF4EF&sideNums=EAF4EF&dates=8BAA9E&hide_border=true" alt="GitHub streak"/></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=Anil7083&background=0B1026&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=E2E8F0&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=94A3B8&hide_border=true" alt="GitHub streak"/></p>
 <p align="center"><img src="https://raw.githubusercontent.com/Anil7083/Anil7083/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/></p>
 
 ## Certifications
