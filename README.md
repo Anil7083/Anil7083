@@ -50,8 +50,8 @@ I have 1+ year of experience building production apps with Flutter, Node.js and 
 ## Activity
 
 <p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Anil7083&show_icons=true&bg_color=0E2A23&title_color=7CF2B0&text_color=EAF4EF&icon_color=FFB547&hide_border=true" height="160" alt="GitHub stats"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Anil7083&layout=compact&bg_color=0E2A23&title_color=7CF2B0&text_color=EAF4EF&icon_color=FFB547&hide_border=true" height="160" alt="Top languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anil7083&theme=github_dark" height="160" alt="GitHub stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anil7083&theme=github_dark" height="160" alt="Top languages"/>
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com?user=Anil7083&background=0E2A23&ring=7CF2B0&fire=FFB547&currStreakLabel=7CF2B0&sideLabels=EAF4EF&currStreakNum=EAF4EF&sideNums=EAF4EF&dates=8BAA9E&hide_border=true" alt="GitHub streak"/></p>
 <p align="center"><img src="https://raw.githubusercontent.com/Anil7083/Anil7083/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/></p>
