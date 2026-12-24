@@ -1,156 +1,62 @@
-<!-- 🔥 BANNER -->
+<p align="center"><img src="assets/header.svg" width="100%" alt="Anil Abnave, full stack Flutter developer"/></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Anil%20Abnave&fontSize=35&fontColor=ffffff&animation=fadeIn" />
+<a href="https://linkedin.com/in/anilabnave"><img src="https://img.shields.io/badge/LinkedIn-0E2A23?style=for-the-badge&logo=linkedin&logoColor=7CF2B0" alt="LinkedIn"/></a>
+<a href="mailto:anilabnav6469@gmail.com"><img src="https://img.shields.io/badge/Email-0E2A23?style=for-the-badge&logo=gmail&logoColor=7CF2B0" alt="Email"/></a>
 </p>
 
-<h1 align="center">Hi 👋, I'm Anil Abnave</h1>
+I have 1+ year of experience building production apps with Flutter, Node.js and PostgreSQL, deployed on AWS (EC2, S3, Route 53). My focus is IoT and real-time systems, where performance and clean architecture matter.
 
-<h3 align="center">
-🚀 Full Stack Flutter Developer | AWS | IoT | Real-Time Systems
-</h3>
+## How my systems talk
+
+<p align="center"><img src="assets/pipeline.svg" width="100%" alt="Sensor to MQTT to Node.js to PostgreSQL to Flutter"/></p>
+
+## Featured work
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>🐄 ePashudhan</h3>
+<p>Smart cattle monitoring with live health tracking from sensors. Farmer, vet and admin roles, plus video consultations and prescriptions.</p>
+<sub>Flutter, Node.js, PostgreSQL, AWS, MQTT, WebSocket</sub>
+</td>
+<td width="33%" valign="top">
+<h3>🌲 Wild Netra</h3>
+<p>Human-wildlife conflict management for the forest department, with real-time alerts, incident tracking and synced patrol monitoring.</p>
+<sub>Flutter, BLoC, Clean Architecture, Node.js, PostgreSQL, AWS</sub>
+</td>
+<td width="33%" valign="top">
+<h3>🚓 Smart Patrolling</h3>
+<p>Built for Ahilyanagar Police: real-time GPS patrol tracking, activity logs, performance tracking and notifications.</p>
+<sub>Flutter, Node.js, PostgreSQL, AWS, GPS</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+- **WorkOrbit:** HRMS with real-time employee tracking, Firebase Auth and a Node.js backend. Reduced manual work by 70%.
+- **AgriModel:** offline-first AI/ML data collection app with cloud sync to PostgreSQL.
+- **Rakshak:** safety app for real-time incident reporting with geolocation and notifications.
+- **FlatFinder:** student accommodation app with chat, image upload and Firebase Auth.
+
+</details>
+
+## Toolbox
+
+<p align="center"><img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,express,postgres,firebase,aws,git,github,vscode,androidstudio" alt="Flutter, Dart, Node.js, Express, PostgreSQL, Firebase, AWS, Git, GitHub, VS Code, Android Studio"/></p>
+
+## Activity
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Flutter+Developer;Full+Stack+Engineer;AWS+%7C+IoT+Integration;Real-Time+Systems+Builder+🚀" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Anil7083&show_icons=true&bg_color=0E2A23&title_color=7CF2B0&text_color=EAF4EF&icon_color=FFB547&hide_border=true" height="160" alt="GitHub stats"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Anil7083&layout=compact&bg_color=0E2A23&title_color=7CF2B0&text_color=EAF4EF&icon_color=FFB547&hide_border=true" height="160" alt="Top languages"/>
 </p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=Anil7083&background=0E2A23&ring=7CF2B0&fire=FFB547&currStreakLabel=7CF2B0&sideLabels=EAF4EF&currStreakNum=EAF4EF&sideNums=EAF4EF&dates=8BAA9E&hide_border=true" alt="GitHub streak"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Anil7083/Anil7083/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/></p>
 
----
+## Certifications
 
-## 💼 About Me
-
-🚀 Full Stack Flutter Developer with **1+ year real-world experience**  
-💼 Currently working at **Wildrex Solutions**  
-📱 Building scalable apps using **Flutter, Node.js & PostgreSQL**  
-☁️ Experienced in **AWS (EC2, S3, Route 53)**  
-📡 Strong in **IoT & real-time systems (WebSocket, MQTT)**  
-⚡ Focused on **performance, clean architecture & scalability**  
-🧠 Passionate about solving real-world problems  
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,express,postgres,firebase,aws,git,github,vscode,androidstudio" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🐄 ePashudhan – Smart Cattle Monitoring System  
-**Flutter | Node.js | PostgreSQL | AWS | IoT**
-
-- Production-grade IoT-based livestock monitoring system  
-- Real-time health tracking using sensors  
-- Multi-role system (Farmer, Veterinarian, Admin)  
-- Telemedicine (video consultation + prescriptions)  
-- WebSocket & MQTT integration  
-
----
-
-### 🌲 Wild Netra – Human-Wildlife Conflict Management  
-**Flutter | Node.js | PostgreSQL | AWS | IoT**
-
-- Enterprise app for forest department  
-- Real-time alert system & incident tracking  
-- Patrol monitoring with live sync  
-- Built using Clean Architecture & BLoC  
-- Secure AWS deployment  
-
----
-
-### 🚓 Smart Patrolling System – Police App  
-**Flutter | Node.js | PostgreSQL | AWS | GPS**
-
-- Developed for Ahilyanagar Police  
-- Real-time GPS tracking & patrol monitoring  
-- Activity logging & performance tracking  
-- Secure backend APIs + notifications  
-
----
-
-## 🌟 Additional Projects
-
-### 📊 WorkOrbit (HRMS & Employee Tracking)
-
-- Built HRMS system with real-time employee tracking  
-- Firebase Auth + Node.js backend  
-- Reduced manual work by **70%**  
-
----
-
-### 🌾 AgriModel App (AI/ML Platform)
-
-- Offline-first mobile app for data collection  
-- Cloud sync with PostgreSQL backend  
-- Improved data efficiency  
-
----
-
-### 🚨 Rakshak App (Safety App)
-
-- Real-time incident reporting system  
-- Geolocation + notifications + secure auth  
-- Enhanced community safety  
-
----
-
-### 🏠 FlatFinder App
-
-- Student accommodation platform  
-- Chat, image upload & Firebase auth  
-- Simplified housing discovery  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Anil7083&show_icons=true&theme=tokyonight" height="150"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Anil7083&layout=compact&theme=tokyonight" height="150"/>
-</p>
-
----
-
-## 🔥 Streak
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Anil7083&theme=tokyonight"/>
-</p>
-
----
-
-## 📜 Certifications
-
-- AI Fluency Framework & Foundations – Anthropic  
-- Model Context Protocol: Advanced Topics – Anthropic  
-- Claude Code in Action – Anthropic  
-- Node.js – Scaler  
-- React.js – Great Learning  
-- Career Essentials – Microsoft & LinkedIn  
-
----
-
-## 🌐 Connect with Me
-
-<p align="center">
-<a href="https://linkedin.com/in/anilabnave">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:anilabnav6469@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
-</a>
-</p>
-
----
-
-## ⚡ Fun Fact
-
-💡 I build real-world production apps using Flutter, IoT & Cloud 🚀  
-
----
-
-<p align="center">
-⭐️ From <a href="https://github.com/Anil7083">Anil Abnave</a>
-</p>
+- **Anthropic:** AI Fluency Framework & Foundations, Model Context Protocol: Advanced Topics, Claude Code in Action
+- **Others:** Node.js (Scaler), React.js (Great Learning), Career Essentials (Microsoft & LinkedIn)
